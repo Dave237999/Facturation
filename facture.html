@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Générateur de Facture Professionnel</title>
+    <link rel="stylesheet" href="./assets/css/facture.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="no-print">🛒 Ma Facture de Fruits</h1>
+
+      <div id="setup" class="no-print">
+        <div class="form-group">
+          <label for="cust-name">Nom Complet</label>
+          <input type="text" id="cust-name" placeholder="Jean Dupont" />
+        </div>
+        <div class="form-group">
+          <label for="cust-email">Email</label>
+          <input type="email" id="cust-email" placeholder="jean@exemple.com" />
+        </div>
+        <div class="form-group">
+          <label for="cust-tel">Téléphone</label>
+          <input type="tel" id="cust-tel" placeholder="06 00 00 00 00" />
+        </div>
+
+        <h3>Sélectionnez vos produits :</h3>
+        <div id="fruit-list" class="fruit-grid"></div>
+
+        <button id="recipe">Générer la Facture</button>
+      </div>
+
+      <div id="invoice-result">
+        <div class="invoice-header">
+          <div>
+            <h2 id="res-name"></h2>
+            <p id="res-email"></p>
+            <p id="res-tel"></p>
+          </div>
+          <div style="text-align: right">
+            <p><strong>Date:</strong> <span id="res-date"></span></p>
+            <p><strong>N° Facture:</strong> #INV-2026</p>
+          </div>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Produit</th>
+              <th>Prix Unit.</th>
+              <th>Quantité</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="invoice-body"></tbody>
+          <tfoot>
+            <tr class="total-row">
+              <td colspan="3" style="text-align: right">TOTAL GÉNÉRAL :</td>
+              <td id="res-total"></td>
+            </tr>
+          </tfoot>
+        </table>
+
+        <button
+          class="no-print"
+          onclick="window.print()"
+          style="background: var(--primary)"
+        >
+          🖨️ Imprimer la Facture
+        </button>
+      </div>
+    </div>
+
+    <script src="./assets/js/facture.js"></script>
+  </body>
+</html>

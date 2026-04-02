@@ -1,0 +1,105 @@
+:root {
+  --primary: #2c3e50;
+  --accent: #27ae60;
+  --light: #ecf0f1;
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--light);
+  color: var(--primary);
+  padding: 20px;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+h1 {
+  text-align: center;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 10px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.fruit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 20px 0;
+}
+.fruit-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1.1rem;
+}
+button:hover {
+  background: #219150;
+}
+
+#invoice-result {
+  margin-top: 30px;
+  display: none;
+  border-top: 2px dashed #ccc;
+  padding-top: 20px;
+}
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+table th,
+table td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+.total-row {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+@media print {
+  .no-print {
+    display: none;
+  }
+  .container {
+    box-shadow: none;
+    width: 100%;
+  }
+}
